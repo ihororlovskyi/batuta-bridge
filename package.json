@@ -1,0 +1,39 @@
+{
+  "name": "batuta-bridge",
+  "version": "0.0.1",
+  "private": true,
+  "description": "Local CLI that reads and prompts Claude Code and Codex sessions",
+  "license": "MIT",
+  "author": "Ihor Orlovskyi",
+  "homepage": "https://github.com/ihororlovskyi/batuta-bridge#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ihororlovskyi/batuta-bridge.git"
+  },
+  "bugs": "https://github.com/ihororlovskyi/batuta-bridge/issues",
+  "type": "module",
+  "bin": {
+    "batuta-bridge": "src/cli.ts",
+    "sb": "src/cli.ts",
+    "session-bridge": "src/cli.ts"
+  },
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "check": "biome check --error-on-warnings . && tsc && node --test test/*.test.ts",
+    "format": "biome check --write .",
+    "lint": "biome check --error-on-warnings .",
+    "test": "node --test test/*.test.ts",
+    "typecheck": "tsc"
+  },
+  "dependencies": {
+    "ws": "^8.23.4"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "^2.6.12",
+    "@types/node": "^24.19.5",
+    "@types/ws": "^8.18.2",
+    "typescript": "^7.1.2"
+  }
+}
